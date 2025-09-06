@@ -1,0 +1,1 @@
+![atlalta's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=atlalta&langs_count=20&theme=vue-dark&show_icons=true&hide_border=true&hide_progress=true&count_private=false&layout=compact)
